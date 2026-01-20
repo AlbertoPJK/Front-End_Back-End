@@ -22,8 +22,7 @@ import java.awt.event.*;
  *              components that are equally likely to be positive or negative.
 * 				
  ***********************************************************************************/
-public class ManyBalls implements ActionListener {
-						// This says "I promise to have an actionPerformed() method"
+public class ManyBalls implements ActionListener {  // This says "I promise to have an actionPerformed() method"
 	private Ball b;									// Our moving ball
 	private ManyBallsView window;                   // The front-end.
 	
@@ -32,15 +31,6 @@ public class ManyBalls implements ActionListener {
 	private static final int TOP_OF_WINDOW = 22;	// Top of the visible window
 	
 	private static final int DELAY_IN_MILLISEC = 20;  // Time delay between ball updates
-	
-	/**
-	 * main -- Start up the window.
-	 * @param	args
-	 */
-	public static void main(String args[]) {
-		// Create the back-end:
-		ManyBalls mb = new ManyBalls();
-	}
 	
 	/**
 	 * Constructor for ManyBallsWithTimer class.  
@@ -90,6 +80,15 @@ public class ManyBalls implements ActionListener {
 
 		// Update the window.
 		window.repaint();
+	}
+
+	/**
+	 * main -- Start up the window.
+	 * @param	args
+	 */
+	public static void main(String args[]) {
+		// Create the back-end:
+		ManyBalls mb = new ManyBalls();
 	}
 }
 		

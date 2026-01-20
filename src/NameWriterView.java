@@ -15,10 +15,10 @@ import java.awt.*;
 public class NameWriterView extends JFrame {
 
     public static final int WINDOW_WIDTH = 600, WINDOW_HEIGHT = 500;
-    private String name;
+    private NameWriter nw;
 
-    public NameWriterView(String name) {
-       this.name = name;
+    public NameWriterView(NameWriter nw) {
+        this.nw = nw;
 
        this.setSize(WINDOW_WIDTH, WINDOW_HEIGHT);
        this.setTitle("Name Writer");
@@ -26,15 +26,11 @@ public class NameWriterView extends JFrame {
        this.setVisible(true);
    }
 
-   public void setName(String name) {
-       this.name = name;
-   }
-
    @Override
    public void paint(Graphics g) {
        g.setColor(Color.WHITE);
        g.fillRect(0,0,WINDOW_WIDTH,WINDOW_HEIGHT);
        g.setColor(Color.BLACK);
-       g.drawString(name, WINDOW_WIDTH / 2, WINDOW_HEIGHT / 2);
+       g.drawString(this.nw.getName(), WINDOW_WIDTH / 2, WINDOW_HEIGHT / 2);
    }
 }

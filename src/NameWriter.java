@@ -16,11 +16,17 @@ import java.util.Scanner; //need this for user input
 public class NameWriter {
 
     private String name;
+    private int age;
     private NameWriterView window; // An instance of my front-end.
 
     public NameWriter() {
         name = "[Enter your name]";
-        window = new NameWriterView(name);
+        age = -1;
+        window = new NameWriterView(this);
+    }
+
+    public String getName() {
+        return name;
     }
 
     public void run() {
@@ -28,9 +34,6 @@ public class NameWriter {
         System.out.print("Enter your name: ");
         Scanner s = new Scanner(System.in);
         name = s.nextLine();
-
-        // Send the name to the window and repaint the window
-        window.setName(name);
 
         window.repaint();
     }

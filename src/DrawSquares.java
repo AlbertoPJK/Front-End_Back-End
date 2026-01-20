@@ -27,6 +27,7 @@ public class DrawSquares {
             System.out.print("How many squares should I draw? ");
             int numSquares = s.nextInt();
             s.nextLine();
+
             System.out.print("How long should their sides be? ");
             int sideLength = s.nextInt();
             s.nextLine();
