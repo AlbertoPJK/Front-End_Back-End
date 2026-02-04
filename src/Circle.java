@@ -26,5 +26,10 @@ public class Circle {
 
     public void draw(Graphics g) {
         // TODO: Write the draw() method for a Circle.
+        g.setColor(color);
+        g.drawOval(x, y, diameter, diameter);
+        g.fillOval(x, y, diameter, diameter);
+
+
     }
 }

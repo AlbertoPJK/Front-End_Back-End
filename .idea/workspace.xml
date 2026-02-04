@@ -5,20 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f99fd03b-72a4-4725-b60a-a7dc829fff59" name="Changes" comment="Minor edits to ManyBallsViewDoubleBuffered to call super.paint(), thereby removing myPaint().">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Front-End Back-End.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SampleGraphicsView.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ImageDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ImageDemo.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ImageDemoView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ImageDemoView.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Circle.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Circle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/CirclePatterns.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/CirclePatterns.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/CirclePatternsView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/CirclePatternsView.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/ManyBalls.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ManyBalls.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ManyBallsView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ManyBallsView.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ManyBallsViewDoubleBuffered.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ManyBallsViewDoubleBuffered.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/NameWriter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/NameWriter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/NameWriterView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/NameWriterView.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SampleGraphics.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SampleGraphics.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,11 +30,26 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;AlbertoPJK&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/MsNamasivayam/Front-End_Back-End&quot;,
+    &quot;accountId&quot;: &quot;b000eb20-0649-4d2a-911a-54bf81a288ec&quot;
+  }
+}</component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
   <component name="ProjectId" id="2JeWuQpNThMmRJ0zB61a5tkwrj6" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+  <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
   <component name="ProjectViewState">
@@ -48,9 +58,16 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
+    &quot;Application.CirclePatterns.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ImageDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ManyBalls.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SampleGraphics.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;/Users/ztblick/IdeaProjects/Front-End Back-End&quot;,
     &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
     &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
@@ -63,7 +80,7 @@
       <recent name="$PROJECT_DIR$/Resources" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.ImageDemo">
+  <component name="RunManager">
     <configuration name="ImageDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="ImageDemo" />
       <module name="Front-End Back-End" />

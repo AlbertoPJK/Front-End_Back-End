@@ -28,12 +28,16 @@ public class NameWriter {
     public String getName() {
         return name;
     }
+    public int getAge() { return age; }
 
     public void run() {
         // Get the name from the user
         System.out.print("Enter your name: ");
         Scanner s = new Scanner(System.in);
         name = s.nextLine();
+
+        System.out.print("Enter your age: ");
+        age = s.nextInt();
 
         window.repaint();
     }

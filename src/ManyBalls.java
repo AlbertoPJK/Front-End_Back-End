@@ -1,6 +1,9 @@
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
+import java.util.ArrayList;
+import java.util.Random;
+
 /*********************************************************************************
  *
  * ManyBalls
@@ -23,8 +26,12 @@ import java.awt.event.*;
 * 				
  ***********************************************************************************/
 public class ManyBalls implements ActionListener {  // This says "I promise to have an actionPerformed() method"
-	private Ball b;									// Our moving ball
-	private ManyBallsView window;                   // The front-end.
+									// Our moving ball
+	private ManyBallsView window;
+    private Random rand;
+
+    private ArrayList<Ball> balls;
+// The front-end.
 	
 	private static final int MAX_WIDTH = 600;		// Window size
 	private static final int MAX_HEIGHT = 700;		// Window size
@@ -40,16 +47,42 @@ public class ManyBalls implements ActionListener {  // This says "I promise to h
 
 		// TODO: modify this to create an array of 100 random Ball objects.
 		// Initialize the Ball.
-		b = new Ball(50, 100, 3, -3, 12, Color.red);
+
+        balls  = new ArrayList<Ball>();
+
+
+        for(int i = 0; i <= 100; i++) {
+            int r = (int)(Math.random()*256);
+            int g = (int)(Math.random()*256);
+            int bl = (int)(Math.random()*256);
+
+            int radius = (int)(Math.random()*45 + 5);
+
+            int speedX = (int)(Math.random()*20 - 10);
+
+            int speedY = (int)(Math.random()*20 - 10);
+
+            int corX = (int)(Math.random()*500);
+
+            int corY = (int)(Math.random()*600);
+
+            Color color = new Color(r, g, bl);
+
+            Ball b = new Ball(corX, corY, speedX, speedY, radius, color);
+
+            balls.add(b);
+
+        }
+
 
 		// Create the front-end:
 		// Version ONE: our basic view. Notice how the animation is a little jerky?
-		this.window = new ManyBallsView(MAX_WIDTH, MAX_HEIGHT, b);
+		//this.window = new ManyBallsView(MAX_WIDTH, MAX_HEIGHT, balls);
 
 		// Version TWO: using inheritance, let's make a double-buffered version of ManyBallsView.
-//		this.window = new ManyBallsViewDoubleBuffered(MAX_WIDTH, MAX_HEIGHT, b);
+		this.window = new ManyBallsViewDoubleBuffered(MAX_WIDTH, MAX_HEIGHT, balls);
 
-		// Toolkit.getDefaultToolkit().sync();  // Consider this to reduce flicker
+		 Toolkit.getDefaultToolkit().sync();  // Consider this to reduce flicker
 
 		// Sets up a timer but does not start it.  Once started, the timer will go
 		//  off every DELAY_IN_MILLISEC milliseconds.  When it goes off all it does
@@ -75,9 +108,11 @@ public class ManyBalls implements ActionListener {  // This says "I promise to h
 
 		// TODO: modify this to call move() and bounce() on all 100 Balls.
 		// Move the ball.
-		b.move();
-		b.bounce(0, MAX_WIDTH, TOP_OF_WINDOW, MAX_HEIGHT);
 
+        for(Ball b : balls) {
+            b.move();
+            b.bounce(0, MAX_WIDTH, TOP_OF_WINDOW, MAX_HEIGHT);
+        }
 		// Update the window.
 		window.repaint();
 	}

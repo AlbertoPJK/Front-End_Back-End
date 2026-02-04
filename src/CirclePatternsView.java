@@ -21,11 +21,19 @@ public class CirclePatternsView extends JFrame {
 
     public CirclePatternsView(ArrayList<Circle> circles) {
         // TODO: Write the view's constructor.
+        this.circles = circles;
+
+        setSize(WINDOW_WIDTH, WINDOW_HEIGHT);
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setVisible(true);
     }
 
     public void paint(Graphics g) {
         // TODO: write paint() so it draws all the circles on the window.
-
+        g.setFont(new Font("Serif", Font.PLAIN, 30));
+        for(Circle c : circles){
+            c.draw(g);
+        }
     }
 
 }

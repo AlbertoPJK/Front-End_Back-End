@@ -38,16 +38,48 @@ public class CirclePatterns {
 
     public void makeRow(int numCircles) {
         // TODO: Write makeRow so it adds the row of circles to the ArrayList of circles.
+        for(int i = 0; i <= numCircles; i++){
+            if(i % 2 == 0) {
+                Circle s = new Circle(FIRST_CORNER_X + (DIAMETER * i),FIRST_CORNER_Y, 30, Color.red);
+                circles.add(s);
+            }
+            else {
+                Circle s = new Circle(FIRST_CORNER_X + (DIAMETER * i),FIRST_CORNER_Y, 30, Color.blue);
+                circles.add(s);
+            }
+        }
+
     }
 
     public void makeDiagonal(int numCircles) {
         // TODO: Write makeDiagonal so it adds the diagonal of circles to the ArrayList of circles.
+        for(int i = 0; i <= numCircles; i++) {
+            if(i % 2 == 0) {
+                Circle s = new Circle(FIRST_CORNER_X + (DIAMETER * i),FIRST_CORNER_Y + (DIAMETER * i), 30, Color.red);
+                circles.add(s);
+            }
+            else {
+                Circle s = new Circle(FIRST_CORNER_X + (DIAMETER * i),FIRST_CORNER_Y + (DIAMETER * i), 30, Color.blue);
+                circles.add(s);
+            }
+        }
     }
 
     public void makeTarget(int numCircles) {
         // TODO: Write makeTarget so it adds the target of circles to the ArrayList of circles.
         // Key idea: the circles have to start big, then get small.
         // That way, when drawn in order, they appear on top of each other.
+
+        for(int i = numCircles; i >= 1; i--) {
+            if(i % 2 == 0) {
+                Circle s = new Circle(400 - (CHANGE_IN_RADIUS * i), 400 - (CHANGE_IN_RADIUS * i), (SMALLEST_RADIUS + (CHANGE_IN_RADIUS * i)) * 2, Color.blue);
+                circles.add(s);
+            }
+            else {
+                Circle s = new Circle(400 - (CHANGE_IN_RADIUS * i), 400 - (CHANGE_IN_RADIUS * i), (SMALLEST_RADIUS + (CHANGE_IN_RADIUS * i)) * 2, Color.red);
+                circles.add(s);
+            }
+        }
     }
 
     public void run() {
